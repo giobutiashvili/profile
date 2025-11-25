@@ -6,10 +6,10 @@ import "bootstrap-vue-3/dist/bootstrap-vue-3.css";
 
 import { library } from '@fortawesome/fontawesome-svg-core'
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
+import { faFilePdf  } from '@fortawesome/free-solid-svg-icons';
+import { faGithub, faLinkedin, faFacebook, } from "@fortawesome/free-brands-svg-icons";
 
-import { faGithub, faLinkedin, faFacebook } from "@fortawesome/free-brands-svg-icons";
-
-library.add(faGithub, faLinkedin, faFacebook);
+library.add(faGithub, faLinkedin, faFacebook, faFilePdf );
  
 const app = createApp(App);
 app.component("font-awesome-icon", FontAwesomeIcon);
