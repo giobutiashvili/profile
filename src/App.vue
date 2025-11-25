@@ -14,8 +14,12 @@ import HomeSection from "./components/HomeSection.vue";
   position: relative;
   z-index: 1;
   color: white;
-  padding: 40px;
-  display: grid;
-  place-items: center; /* optional, centralizes content */
+}
+h2,
+h3,
+h4,
+p,
+span {
+  color: rgb(148 163 184);
 }
 </style>
